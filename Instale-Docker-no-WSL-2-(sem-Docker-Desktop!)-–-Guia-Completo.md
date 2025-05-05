@@ -1,4 +1,4 @@
-# 🐳 Instale Docker no WSL 2 (sem Docker Desktop!) – Guia Completo 🚀
+
 
 Quer usar Docker no Windows sem depender do Docker Desktop? Este passo a passo mostra como configurar tudo direto no **WSL 2** (Windows Subsystem for Linux), funcionando com **Bash, Zsh e PowerShell**.
 
